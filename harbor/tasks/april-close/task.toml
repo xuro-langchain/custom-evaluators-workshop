@@ -1,0 +1,31 @@
+schema_version = "1.4"
+# Harbor downloads these from the sandbox after the trial, so that we can read what the agent left.
+artifacts = ["/app/reconcile.py", "/app/output/reconciliation.json"]
+
+[task]
+name = "harbor-workshop/april-close"
+version = "1.0.0"
+description = "Reconcile the April ledger against the bank statement, and leave a script that does it again"
+authors = []
+keywords = []
+
+[metadata]
+
+[verifier]
+timeout_sec = 300.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]

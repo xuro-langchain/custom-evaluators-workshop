@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "deepagents>=0.7.7,<0.8",
+    "langchain-anthropic>=1.4.7"
+  ],
+  "graphs": {
+    "reconciler": "./agent.py:reconciler",
+    "reconciler_with_guide": "./agent.py:reconciler_with_guide"
+  }
+}
